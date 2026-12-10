@@ -34,6 +34,7 @@
 | [0496-next-greater-element-i](https://github.com/malli-tech/java-dsa-365/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/malli-tech/java-dsa-365/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/malli-tech/java-dsa-365/tree/master/0704-binary-search) |
+| [1260-shift-2d-grid](https://github.com/malli-tech/java-dsa-365/tree/master/1260-shift-2d-grid) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/malli-tech/java-dsa-365/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2256-minimum-average-difference](https://github.com/malli-tech/java-dsa-365/tree/master/2256-minimum-average-difference) |
 | [2553-separate-the-digits-in-an-array](https://github.com/malli-tech/java-dsa-365/tree/master/2553-separate-the-digits-in-an-array) |
@@ -208,6 +209,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/malli-tech/java-dsa-365/tree/master/0054-spiral-matrix) |
+| [1260-shift-2d-grid](https://github.com/malli-tech/java-dsa-365/tree/master/1260-shift-2d-grid) |
 | [2553-separate-the-digits-in-an-array](https://github.com/malli-tech/java-dsa-365/tree/master/2553-separate-the-digits-in-an-array) |
 ## Backtracking
 |  |
@@ -225,6 +227,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/malli-tech/java-dsa-365/tree/master/0054-spiral-matrix) |
+| [1260-shift-2d-grid](https://github.com/malli-tech/java-dsa-365/tree/master/1260-shift-2d-grid) |
 ## Design
 |  |
 | ------- |
