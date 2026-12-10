@@ -34,6 +34,7 @@
 | [0496-next-greater-element-i](https://github.com/malli-tech/java-dsa-365/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/malli-tech/java-dsa-365/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/malli-tech/java-dsa-365/tree/master/0704-binary-search) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/malli-tech/java-dsa-365/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2256-minimum-average-difference](https://github.com/malli-tech/java-dsa-365/tree/master/2256-minimum-average-difference) |
 | [2553-separate-the-digits-in-an-array](https://github.com/malli-tech/java-dsa-365/tree/master/2553-separate-the-digits-in-an-array) |
 | [2574-left-and-right-sum-differences](https://github.com/malli-tech/java-dsa-365/tree/master/2574-left-and-right-sum-differences) |
@@ -156,6 +157,7 @@
 | [0202-happy-number](https://github.com/malli-tech/java-dsa-365/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/malli-tech/java-dsa-365/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/malli-tech/java-dsa-365/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/malli-tech/java-dsa-365/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/malli-tech/java-dsa-365/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Bit Manipulation
 |  |
@@ -238,5 +240,14 @@
 ## Number Theory
 |  |
 | ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/malli-tech/java-dsa-365/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/malli-tech/java-dsa-365/tree/master/3658-gcd-of-odd-and-even-sums) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/malli-tech/java-dsa-365/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/malli-tech/java-dsa-365/tree/master/1979-find-greatest-common-divisor-of-array) |
 <!---LeetCode Topics End-->
