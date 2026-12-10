@@ -156,6 +156,7 @@
 | [0202-happy-number](https://github.com/malli-tech/java-dsa-365/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/malli-tech/java-dsa-365/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/malli-tech/java-dsa-365/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [3658-gcd-of-odd-and-even-sums](https://github.com/malli-tech/java-dsa-365/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -234,4 +235,8 @@
 |  |
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/malli-tech/java-dsa-365/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Number Theory
+|  |
+| ------- |
+| [3658-gcd-of-odd-and-even-sums](https://github.com/malli-tech/java-dsa-365/tree/master/3658-gcd-of-odd-and-even-sums) |
 <!---LeetCode Topics End-->
