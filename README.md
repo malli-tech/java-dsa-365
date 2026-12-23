@@ -33,6 +33,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/malli-tech/java-dsa-365/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0496-next-greater-element-i](https://github.com/malli-tech/java-dsa-365/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/malli-tech/java-dsa-365/tree/master/0560-subarray-sum-equals-k) |
+| [0628-maximum-product-of-three-numbers](https://github.com/malli-tech/java-dsa-365/tree/master/0628-maximum-product-of-three-numbers) |
 | [0704-binary-search](https://github.com/malli-tech/java-dsa-365/tree/master/0704-binary-search) |
 | [1260-shift-2d-grid](https://github.com/malli-tech/java-dsa-365/tree/master/1260-shift-2d-grid) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/malli-tech/java-dsa-365/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -121,6 +122,7 @@
 | [0268-missing-number](https://github.com/malli-tech/java-dsa-365/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/malli-tech/java-dsa-365/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/malli-tech/java-dsa-365/tree/master/0349-intersection-of-two-arrays) |
+| [0628-maximum-product-of-three-numbers](https://github.com/malli-tech/java-dsa-365/tree/master/0628-maximum-product-of-three-numbers) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/malli-tech/java-dsa-365/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Dynamic Programming
 |  |
@@ -163,6 +165,7 @@
 | [0202-happy-number](https://github.com/malli-tech/java-dsa-365/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/malli-tech/java-dsa-365/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/malli-tech/java-dsa-365/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0628-maximum-product-of-three-numbers](https://github.com/malli-tech/java-dsa-365/tree/master/0628-maximum-product-of-three-numbers) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/malli-tech/java-dsa-365/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/malli-tech/java-dsa-365/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Bit Manipulation
