@@ -41,6 +41,7 @@
 | [2553-separate-the-digits-in-an-array](https://github.com/malli-tech/java-dsa-365/tree/master/2553-separate-the-digits-in-an-array) |
 | [2574-left-and-right-sum-differences](https://github.com/malli-tech/java-dsa-365/tree/master/2574-left-and-right-sum-differences) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/malli-tech/java-dsa-365/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [3731-find-missing-elements](https://github.com/malli-tech/java-dsa-365/tree/master/3731-find-missing-elements) |
 ## Hash Table
 |  |
 | ------- |
@@ -60,6 +61,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/malli-tech/java-dsa-365/tree/master/0560-subarray-sum-equals-k) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/malli-tech/java-dsa-365/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/malli-tech/java-dsa-365/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3731-find-missing-elements](https://github.com/malli-tech/java-dsa-365/tree/master/3731-find-missing-elements) |
 ## String
 |  |
 | ------- |
@@ -124,6 +126,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/malli-tech/java-dsa-365/tree/master/0349-intersection-of-two-arrays) |
 | [0628-maximum-product-of-three-numbers](https://github.com/malli-tech/java-dsa-365/tree/master/0628-maximum-product-of-three-numbers) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/malli-tech/java-dsa-365/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3731-find-missing-elements](https://github.com/malli-tech/java-dsa-365/tree/master/3731-find-missing-elements) |
 ## Dynamic Programming
 |  |
 | ------- |
